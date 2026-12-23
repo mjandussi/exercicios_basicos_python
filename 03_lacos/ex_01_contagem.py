@@ -7,3 +7,12 @@ Dica: range(inicio, fim, passo). O fim NÃO é incluído.
 """
 
 # sua solução aqui
+# numeros = range(1, 11)
+# for numero in numeros:
+#     print(numero)
+
+
+passo = 2
+numeros_pares = range(2, 21, passo)
+for numero in numeros_pares:
+    print(numero)
